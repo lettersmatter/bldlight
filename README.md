@@ -5,6 +5,7 @@ bldlight is fork of maxmati/a4tech-bloody-linux-driver. Goals of it are personal
 Differences by original repository:
 1. compiling with only make(without CMake)
 2. add support of Bloody A60
+3. add support of Bloody AL90
 
 Planned improves:
 1. migrating to C
