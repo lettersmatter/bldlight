@@ -4,15 +4,16 @@
 
 static const int A4TECH_VID = 0x09da;
 
-static const int BLOODY_A60_PID = 0x3e1d, BLOODY_J95S_PID = 0xfee3, BLOODY_RT5_PID = 0x7f1b, BLOODY_V8M_PID = 0x1094, 
+static const int BLOODY_A60_PID = 0x3e1d, BLOODY_J95S_PID = 0xfee3, BLOODY_RT5_PID = 0x7f1b, BLOODY_V8M_PID = 0x1094,
 	BLOODY_R8_PID = 0x7c10, BLOODY_V5_PID = 0x172A, BLOODY_V7_PID = 0xF613, BLOODY_V8_PID = 0x11F5, BLOODY_R7_PID = 0x1485,
-	BLOODY_R8_1_PID = 0x14ee, BLOODY_R3_PID = 0x1a5a, BLOODY_AL9_PID = 0xf633, BLOODY_R70_PID = 0xf643, BLOODY_A7_PID = 0x7e36,
-	BLOODY_A9_PID = 0x1003;
+	BLOODY_R8_1_PID = 0x14ee, BLOODY_R3_PID = 0x1a5a, BLOODY_AL9_PID = 0xf633, BLOODY_AL90_PID = 0xf6e7, BLOODY_R70_PID = 0xf643,
+    BLOODY_A7_PID = 0x7e36, BLOODY_A9_PID = 0x1003;
 
-static const int COMPATIBLE_PIDS[] = { 
+static const int COMPATIBLE_PIDS[] = {
     BLOODY_A60_PID, BLOODY_J95S_PID, BLOODY_RT5_PID, BLOODY_V8M_PID, BLOODY_R8_PID,
 	BLOODY_V5_PID, BLOODY_V7_PID, BLOODY_V8_PID, BLOODY_R7_PID, BLOODY_R8_1_PID,
-	BLOODY_R3_PID, BLOODY_AL9_PID, BLOODY_R70_PID, BLOODY_A7_PID, BLOODY_A9_PID
+	BLOODY_R3_PID, BLOODY_AL9_PID, BLOODY_AL90_PID, BLOODY_R70_PID, BLOODY_A7_PID,
+    BLOODY_A9_PID
 };
 
 std::string get_name(const int mouse_pid) {
@@ -33,6 +34,8 @@ std::string get_name(const int mouse_pid) {
             return "Bloody R3";
         case BLOODY_AL9_PID:
             return "Bloody AL9";
+        case BLOODY_AL90_PID:
+            return "Bloody AL90";
         case BLOODY_R70_PID:
             return "Bloody R70";
         case BLOODY_A7_PID:
